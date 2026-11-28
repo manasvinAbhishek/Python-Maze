@@ -1,2 +1,3 @@
-# Python Maze 1.0.0
-Native Android learning app with 15 offline challenges, local progress and embedded Python 3.11 playground. ARM64 and x86_64. No account or network permission. Use trusted code only: execution tracing limits ordinary Python loops but is not a security sandbox or hard timeout. NumPy/Pandas are not bundled in this initial version. APK is debug-signed for personal testing, not Play Store distribution.
+# Python Maze application documentation
+
+See the [main README](README.md) for current features, installation, architecture, release history, device testing and limitations.
